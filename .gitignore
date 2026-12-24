@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Encrypted sample outputs
+*.enc
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
